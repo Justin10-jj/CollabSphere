@@ -1,0 +1,14 @@
+/* Login.css */
+.Login-container {
+  max-width: 450px;
+  margin: 70px auto;
+  padding: 35px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.Login-container h2 {
+  text-align: center;
+  color: #1E3A8A;
+}
